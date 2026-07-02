@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Egg Incubator",
+        "year": "2024",
+        "description": "Designed and developed an automatic egg incubator system to maintain optimal temperature and humidity for the hatching process. The project integrates sensors, a microcontroller, and an automatic control system to monitor environmental conditions, regulate heating, and improve hatching efficiency while minimizing manual intervention.",
+        "image": "images/TELUR.jpeg"
+    },
+    {
+        "title": "Water Level",
+        "year": "2024",
+        "description": "Designed and developed a water level monitoring system using sensors and a microcontroller to measure and monitor water levels in real time. The system automatically detects changes in water level and provides visual or audible alerts when predefined thresholds are reached, improving efficiency, safety, and water resource management.",
+        "image": "images/e.jpeg"
+    }
+	]

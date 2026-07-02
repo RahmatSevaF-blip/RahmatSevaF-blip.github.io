@@ -1,0 +1,16 @@
+[
+    {
+        "university": "Semarang State Polytechnic",
+		"logo": "images/polines-logo.png",
+        "major": "Electrical Engineering Departement - Electronic Diploma Study Program",
+        "year": "2023 - 2026",
+        "description": "Pursued a Diploma III in Electronics Engineering, focusing on PLC, HMI, microcontrollers, control systems, IoT, PCB design, and industrial automation. Actively developed various electronics and microcontroller-based technology projects."
+    },
+    {
+        "university": "State Vocational High School 2 Kendal",
+		"logo": "images/smk2kendal.jpg",
+        "major": "Electrical Power Systems Installation Engineering",
+        "year": "2020 - 2023",
+        "description": "Electrical Power Installation Engineering covers the study of electrical installation systems, power generation, transmission and distribution, electrical machines, motor control systems, Programmable Logic Controllers (PLC), industrial automation, electrical protection systems, electrical drawing and design, measurement and instrumentation, occupational health and safety (OHS), electrical maintenance and troubleshooting, wiring and panel assembly, power distribution systems, basic electronics and control systems, and the fundamentals of renewable energy systems. These subjects provide the knowledge and practical skills required to design, install, operate, maintain, and troubleshoot electrical systems in residential, commercial, and industrial environment"
+    }
+]

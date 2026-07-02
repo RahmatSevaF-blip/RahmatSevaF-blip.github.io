@@ -1,0 +1,29 @@
+{
+    "name": "Rahmat Seva Febrianto- D3 Teknik Elektronika",
+    "description": "Perkenalkan, nama saya Rahmat Seva Febrianto, lulusan D3 Teknik Elektronika Politeknik Negeri Semarang. Saya memiliki minat di bidang sistem kontrol, mikrokontroler, PLC, serta pemeliharaan dan instalasi kelistrikan. Melalui pengalaman magang di bidang quality control, engineering, dan maintenance, saya terbiasa bekerja secara teliti, mampu bekerja sama dalam tim, serta memiliki kemampuan problem solving yang baik. Saya siap belajar hal baru dan berkontribusi secara maksimal dalam lingkungan kerja yang profesional.",
+    "profileImage": "images/poto.jpeg",
+    "email": "febriantorahmat949@gmail.com",
+    "phone": "083869932571",
+    "socialMedia": [
+        {
+            "platform": "Instagram",
+            "url": "https://Instagram.com/sevafebrian20_?igsh=MXZ2amY1bWo3eG5qaQ=="
+        }
+           ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/CV Seva.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+        {"name": "PCB Desaign", "icon": "fa-microchip", "level": 90},
+        {"name": "Microtontroller programming", "icon": "fas fa-microchip", "level": 70},
+        {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 90},
+        {"name": "Arduino Development", "icon": "fas fa-robot", "level": 90},
+	{"name": "PLC Programming", "icon": "fas fa-cogs", "level": 90},
+        {"name": "Electrical Mintenance", "icon": "fas fa-bolt", "level": 85},
+	{"name": "Ekectrical Troublesooting", "icon": "fas fa-bolt", "level": 95},
+	{"name": "Embedded Systems", "icon": "fas fa-microchip", "level": 90},
+	{"name": "Foreign Languages", "icon": "fas fa-language", "level": 85}
+    ]
+}
